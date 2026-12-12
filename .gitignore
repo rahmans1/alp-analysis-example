@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.npz
+condor/logs/
+condor/samples.txt
+out/
+plots/
