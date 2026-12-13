@@ -1,0 +1,46 @@
+{
+ "reader": "uproot",
+ "sample": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_1.0",
+ "files": 4,
+ "events": 4000,
+ "reco_pairs": 3649,
+ "phases": [
+  {
+   "phase": "start-up: imports",
+   "wall": 3.62,
+   "cpu": 3.15,
+   "MB": 21.6
+  },
+  {
+   "phase": "file 1",
+   "wall": 4.29,
+   "cpu": 2.23,
+   "MB": 57.5
+  },
+  {
+   "phase": "file 2",
+   "wall": 4.38,
+   "cpu": 2.23,
+   "MB": 61.4
+  },
+  {
+   "phase": "file 3",
+   "wall": 4.41,
+   "cpu": 2.27,
+   "MB": 62.0
+  },
+  {
+   "phase": "file 4",
+   "wall": 4.25,
+   "cpu": 2.33,
+   "MB": 58.3
+  }
+ ],
+ "start_s": 3.6,
+ "per_file_s": 4.3,
+ "per_file_cpu_s": 2.3,
+ "start_MB": 21.6,
+ "per_file_MB": 59.8,
+ "total_s": 20.9,
+ "made": "2026-12-13T01:13:44+00:00"
+}

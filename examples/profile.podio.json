@@ -1,0 +1,46 @@
+{
+ "reader": "podio",
+ "sample": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_1.0",
+ "files": 4,
+ "events": 4000,
+ "reco_pairs": 3649,
+ "phases": [
+  {
+   "phase": "start-up: imports",
+   "wall": 4.28,
+   "cpu": 3.97,
+   "MB": 9.0
+  },
+  {
+   "phase": "file 1",
+   "wall": 35.66,
+   "cpu": 34.91,
+   "MB": 232.1
+  },
+  {
+   "phase": "file 2",
+   "wall": 21.95,
+   "cpu": 21.39,
+   "MB": 238.7
+  },
+  {
+   "phase": "file 3",
+   "wall": 21.27,
+   "cpu": 20.69,
+   "MB": 239.9
+  },
+  {
+   "phase": "file 4",
+   "wall": 21.95,
+   "cpu": 21.35,
+   "MB": 232.5
+  }
+ ],
+ "start_s": 4.3,
+ "per_file_s": 25.2,
+ "per_file_cpu_s": 24.6,
+ "start_MB": 9.0,
+ "per_file_MB": 235.8,
+ "total_s": 105.1,
+ "made": "2026-12-13T01:15:30+00:00"
+}

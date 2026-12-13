@@ -1,0 +1,260 @@
+{
+ "base": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k",
+ "sample": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0",
+ "words": [],
+ "source": "list ../../lists/alp-50k.files.txt.gz, made 2026-12-13T01:05:49+00:00",
+ "made": "2026-12-13T01:10:13+00:00",
+ "files_in_sample": 50,
+ "files": [
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run000/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run000.0000.eicrecon.edm4eic.rnt.root",
+   "size": 274187021,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run000"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run001/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run001.0000.eicrecon.edm4eic.rnt.root",
+   "size": 268286354,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run001"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run002/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run002.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273541303,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run002"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run003/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run003.0000.eicrecon.edm4eic.rnt.root",
+   "size": 267200697,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run003"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run004/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run004.0000.eicrecon.edm4eic.rnt.root",
+   "size": 272039992,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run004"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run005/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run005.0000.eicrecon.edm4eic.rnt.root",
+   "size": 271392872,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run005"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run006/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run006.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273298524,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run006"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run007/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run007.0000.eicrecon.edm4eic.rnt.root",
+   "size": 270895106,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run007"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run008/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run008.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273920656,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run008"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run009/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run009.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273787705,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run009"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run010/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run010.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273778623,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run010"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run011/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run011.0000.eicrecon.edm4eic.rnt.root",
+   "size": 271248967,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run011"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run012/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run012.0000.eicrecon.edm4eic.rnt.root",
+   "size": 271229992,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run012"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run013/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run013.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273381848,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run013"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run014/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run014.0000.eicrecon.edm4eic.rnt.root",
+   "size": 270352756,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run014"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run015/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run015.0000.eicrecon.edm4eic.rnt.root",
+   "size": 274185255,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run015"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run016/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run016.0000.eicrecon.edm4eic.rnt.root",
+   "size": 271746074,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run016"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run017/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run017.0000.eicrecon.edm4eic.rnt.root",
+   "size": 271451684,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run017"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run018/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run018.0000.eicrecon.edm4eic.rnt.root",
+   "size": 269601469,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run018"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run019/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run019.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273525285,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run019"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run020/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run020.0000.eicrecon.edm4eic.rnt.root",
+   "size": 274705094,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run020"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run021/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run021.0000.eicrecon.edm4eic.rnt.root",
+   "size": 272034631,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run021"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run022/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run022.0000.eicrecon.edm4eic.rnt.root",
+   "size": 267547341,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run022"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run023/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run023.0000.eicrecon.edm4eic.rnt.root",
+   "size": 274171055,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run023"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run024/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run024.0000.eicrecon.edm4eic.rnt.root",
+   "size": 277606968,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run024"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run025/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run025.0000.eicrecon.edm4eic.rnt.root",
+   "size": 269055369,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run025"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run026/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run026.0000.eicrecon.edm4eic.rnt.root",
+   "size": 267696752,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run026"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run027/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run027.0000.eicrecon.edm4eic.rnt.root",
+   "size": 269453691,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run027"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run028/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run028.0000.eicrecon.edm4eic.rnt.root",
+   "size": 271862968,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run028"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run029/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run029.0000.eicrecon.edm4eic.rnt.root",
+   "size": 268391495,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run029"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run030/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run030.0000.eicrecon.edm4eic.rnt.root",
+   "size": 269838298,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run030"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run031/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run031.0000.eicrecon.edm4eic.rnt.root",
+   "size": 275681387,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run031"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run032/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run032.0000.eicrecon.edm4eic.rnt.root",
+   "size": 271668958,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run032"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run033/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run033.0000.eicrecon.edm4eic.rnt.root",
+   "size": 276354527,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run033"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run034/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run034.0000.eicrecon.edm4eic.rnt.root",
+   "size": 270152426,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run034"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run035/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run035.0000.eicrecon.edm4eic.rnt.root",
+   "size": 271105021,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run035"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run036/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run036.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273184171,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run036"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run037/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run037.0000.eicrecon.edm4eic.rnt.root",
+   "size": 271444215,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run037"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run038/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run038.0000.eicrecon.edm4eic.rnt.root",
+   "size": 269550990,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run038"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run039/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run039.0000.eicrecon.edm4eic.rnt.root",
+   "size": 269965017,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run039"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run040/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run040.0000.eicrecon.edm4eic.rnt.root",
+   "size": 274017827,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run040"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run041/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run041.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273111782,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run041"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run042/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run042.0000.eicrecon.edm4eic.rnt.root",
+   "size": 268064043,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run042"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run043/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run043.0000.eicrecon.edm4eic.rnt.root",
+   "size": 272665501,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run043"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run044/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run044.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273388196,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run044"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run045/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run045.0000.eicrecon.edm4eic.rnt.root",
+   "size": 270466058,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run045"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run046/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run046.0000.eicrecon.edm4eic.rnt.root",
+   "size": 268919531,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run046"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run047/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run047.0000.eicrecon.edm4eic.rnt.root",
+   "size": 273969753,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run047"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run048/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run048.0000.eicrecon.edm4eic.rnt.root",
+   "size": 271760576,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run048"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/alp-50k/FILE/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run049/plain/RECO/madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run049.0000.eicrecon.edm4eic.rnt.root",
+   "size": 270068842,
+   "run": "madgraph5-3.8.1-1.0_aem-ax-emee_10x100_ma_20.0_run049"
+  }
+ ]
+}

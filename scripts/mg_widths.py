@@ -7,7 +7,9 @@ is in them) with a line ``DECAY 9000005 <width in GeV>``. c*tau = hbar*c / width
     mg_widths.py <out.json> <sample-name>=<banner file> [...]
 
 e.g. ``aem-ax-emee_10x100_ma_0.1=<log dir>/ma_0.1/mg5out_0.log``. The sample
-names must match the .npz names extract.py wrote, without the generator prefix.
+names are the names find_files.py lists, without the generator prefix; the
+result is ``mg_widths.json`` at the top of this repository, which
+``report.py`` and ``scan.py`` read.
 """
 import json, re, sys
 
